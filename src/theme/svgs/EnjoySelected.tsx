@@ -1,0 +1,92 @@
+import * as React from 'react'
+import Svg, { SvgProps, Path, G } from 'react-native-svg'
+export const EnjoySelectedIcon = (props: SvgProps) => (
+  <Svg id="svg8" height={24} viewBox="0 0 32 32" width={24} {...props}>
+    <G id="g1331" transform="translate(-40.012 -40.026)">
+      <Path
+        id="rect1177"
+        d="m48 42c-1.610617 0-3.072579.964923-3.707031 2.445312l-2.212891 5.160157c-.068789.157032-.080078.278389-.080078.410156v1.384766c0 1.410987.833351 2.629848 2.025391 3.21875v11.78125c0 1.977102 1.622506 3.599609 3.599609 3.599609h11.375c.552285 0 1-.447715 1-1s-.447715-1-1-1h-11.375c-.903697 0-1.599609-.695912-1.599609-1.599609v-11.445313c.847723-.104088 1.610521-.491751 2.173828-1.083984.65782.691024 1.580369 1.128906 2.601562 1.128906 1.021136 0 1.9423-.437842 2.59961-1.128906.657309.691064 1.578473 1.128906 2.599609 1.128906s1.9423-.437842 2.599609-1.128906c.65731.691064 1.578474 1.128906 2.59961 1.128906 1.021194 0 1.943742-.437882 2.601562-1.128906.65731.691064 1.578474 1.128906 2.59961 1.128906 1.976921 0 3.599609-1.622688 3.599609-3.599609v-1.1875c.04465-.204256.02415-.417368-.05859-.609375l-2.230472-5.164063c-.638436-1.47827-2.100696-2.439453-3.710938-2.439453zm-4 9h3.199219v.400391c0 .903878-.695732 1.599609-1.59961 1.599609s-1.599609-.695731-1.599609-1.599609zm5.199219 0h3.201172v.400391c0 .903877-.695732 1.599609-1.59961 1.599609-.903877 0-1.601562-.696635-1.601562-1.599609zm5.201172 0h3.199218v.400391c0 .903878-.695731 1.599609-1.599609 1.599609s-1.599609-.695731-1.599609-1.599609zm5.199218 0h3.201172v.400391c0 .902974-.697684 1.599609-1.601562 1.599609s-1.59961-.695732-1.59961-1.599609zm5.201172 0h3.199219v.400391c0 .903878-.695731 1.599609-1.599609 1.599609-.903879 0-1.59961-.695732-1.59961-1.599609z"
+        font-variant-ligatures="normal"
+        font-variant-position="normal"
+        font-variant-caps="normal"
+        font-variant-numeric="normal"
+        font-variant-alternates="normal"
+        font-variant-east-asian="normal"
+        font-feature-settings="normal"
+        font-variation-settings="normal"
+        text-indent={0}
+        text-align="start"
+        text-decoration-line="none"
+        text-decoration-style="solid"
+        text-decoration-color="rgb(0,0,0)"
+        text-transform="none"
+        text-orientation="mixed"
+        white-space="normal"
+        shape-padding={0}
+        shape-margin={0}
+        inline-size={0}
+        isolation="auto"
+        mix-blend-mode="normal"
+        solid-color="rgb(0,0,0)"
+        solid-opacity={1}
+        vectorEffect="none"
+      />
+      <Path
+        id="path3743"
+        d="m64.609375 56.513672c-2.977321 0-5.392578 2.479593-5.392578 5.486328 0 4.762769 4.826172 7.876953 4.826172 7.876953a1.0001 1.0001 0 0 0 1.132812 0s4.824219-3.114183 4.824219-7.876953c0-3.006736-2.413303-5.486328-5.390625-5.486328zm-.04102 4.03125a1.4239348 1.4548275 0 0 1 .04102 0 1.4239348 1.4548275 0 0 1 1.423828 1.455078 1.4239348 1.4548275 0 0 1 -1.423828 1.455078 1.4239348 1.4548275 0 0 1 -1.423828-1.455078 1.4239348 1.4548275 0 0 1 1.382812-1.455078z"
+        font-variant-ligatures="normal"
+        font-variant-position="normal"
+        font-variant-caps="normal"
+        font-variant-numeric="normal"
+        font-variant-alternates="normal"
+        font-variant-east-asian="normal"
+        font-feature-settings="normal"
+        font-variation-settings="normal"
+        text-indent={0}
+        text-align="start"
+        text-decoration-line="none"
+        text-decoration-style="solid"
+        text-decoration-color="rgb(0,0,0)"
+        text-transform="none"
+        text-orientation="mixed"
+        white-space="normal"
+        shape-padding={0}
+        shape-margin={0}
+        inline-size={0}
+        isolation="auto"
+        mix-blend-mode="normal"
+        solid-color="rgb(0,0,0)"
+        solid-opacity={1}
+        vectorEffect="none"
+      />
+      <Path
+        id="path3749"
+        d="m49 58a1.0001 1.0001 0 0 0 -1 1v5a1.0001 1.0001 0 0 0 1 1h5.949219a1.0001 1.0001 0 0 0 1-1v-5a1.0001 1.0001 0 0 0 -1-1z"
+        font-variant-ligatures="normal"
+        font-variant-position="normal"
+        font-variant-caps="normal"
+        font-variant-numeric="normal"
+        font-variant-alternates="normal"
+        font-variant-east-asian="normal"
+        font-feature-settings="normal"
+        font-variation-settings="normal"
+        text-indent={0}
+        text-align="start"
+        text-decoration-line="none"
+        text-decoration-style="solid"
+        text-decoration-color="rgb(0,0,0)"
+        text-transform="none"
+        text-orientation="mixed"
+        white-space="normal"
+        shape-padding={0}
+        shape-margin={0}
+        inline-size={0}
+        isolation="auto"
+        mix-blend-mode="normal"
+        solid-color="rgb(0,0,0)"
+        solid-opacity={1}
+        vectorEffect="none"
+      />
+    </G>
+  </Svg>
+)

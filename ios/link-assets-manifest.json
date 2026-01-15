@@ -1,0 +1,41 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/theme/assets/fonts/Argon-Medium.otf",
+      "sha1": "4cbd4136fd33364ed957ab6da05d9c52cafcfe3c"
+    },
+    {
+      "path": "src/theme/assets/fonts/Montserrat-Bold.ttf",
+      "sha1": "98c66622226025f539568865af96df5175e2979c"
+    },
+    {
+      "path": "src/theme/assets/fonts/Montserrat-Medium.ttf",
+      "sha1": "25c429296b9d6eb242cba92d1ee7fae484b019cb"
+    },
+    {
+      "path": "src/theme/assets/fonts/NotoSansSC-Bold.otf",
+      "sha1": "60a514fd2a07ca63ebd7f5484951e50cb03f4fc2"
+    },
+    {
+      "path": "src/theme/assets/fonts/NotoSansSC-Medium.otf",
+      "sha1": "57f0f560df654bc8e322a44c947672ae92cd2fad"
+    },
+    {
+      "path": "src/theme/assets/fonts/NotoSansSC-Regular.otf",
+      "sha1": "7fb779ea2a8d83d7f80d4a2865d1ebb5e3cf1257"
+    },
+    {
+      "path": "src/theme/assets/fonts/Ubuntu-Bold.ttf",
+      "sha1": "020aaec9cdeb59aa8ebd2e4c693527cddb2d1577"
+    },
+    {
+      "path": "src/theme/assets/fonts/Ubuntu-Medium.ttf",
+      "sha1": "da662f767e6261491e20da197bd7ffbb7a7d122c"
+    },
+    {
+      "path": "src/theme/assets/fonts/Ubuntu-Regular.ttf",
+      "sha1": "8238e55f0320c3abc74057c988367c2f25fa3727"
+    }
+  ]
+}
